@@ -1,0 +1,9 @@
+El Machine Learning es un campo de la inteligencia artificial que está impactando
+últimamente en todas las áreas del conocimiento. Las áreas de las ciencias sociales, en
+especial la educación, no es ajena a ella, por tanto, se realiza una revisión sistemática de la
+literatura sobre aquellas técnicas y aplicaciones del Machine Learning e inteligencia
+artificial en Educación. La falta de conocimientos y habilidades de los educadores en
+Machine Learning e inteligencia artificial limita la implementación óptima de estas
+tecnologías en la educación. El objetivo de este trabajo es identificar las oportunidades de
+mejora de los procesos de enseñanza-aprendizaje y la gestión educativa en todos los niveles
+del contexto educativo a través de la aplicación de Machine Learning e inteligencia artificial. 
